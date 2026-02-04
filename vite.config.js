@@ -4,5 +4,5 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
     plugins: [react(), tailwindcss()],
-    base: '/ba-agent/',  // Replace 'ba-agent' with your repo name
+    base: '/ba-agent/',
 })
